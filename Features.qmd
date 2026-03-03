@@ -1,5 +1,5 @@
 ---
-tile: Features and Ideas
+tile: Todoistic Features & Ideas
 format: gfm
 ---
 
