@@ -53,6 +53,7 @@ Some Ideas for the wiki:
 ------------------------------------------------------------------------
 
 - [Front End Features](FrontEndFeatures.qmd):
+  - [Dark Mode](Feature-Dark-Mode.qmd)
 - [Agentic Features](AgenticFeatures.qmd):
 - [Todo App wanted features](Features.qmd):
 - [Lessons Learned](Lessons.qmd):
