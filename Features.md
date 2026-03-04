@@ -1,6 +1,11 @@
 
 
-## Todo App wanted features:
+## Agentic Todoist Completed features:
+
+1.  [x] added a [dark mode](Feature-Dark-Mode.qmd) toggler as a web
+    component.
+
+## Agentic Todoist Requested features:
 
 1.  add some todoist features to the app parsing:
     - p1-p4 priority levels via
