@@ -31,23 +31,24 @@ you get started and make the most of this project.
 
 Some Ideas for the wiki:
 
-1.  document the codebase and architecture of the project using mermaid
+1.  Document the codebase and architecture of the project using mermaid
     charts and diagrams generated using a new agentic skill
-2.  discover how to generate api documentation with a static site
+2.  Discover how to generate api documentation with a static site
     generator but with but based on `quarto` markdown rather than
     [Eleventy](https://www.11ty.dev/) that was used in the starter kit.
-3.  learn about linting tools and prettier tool to format the codebase
+3.  Learn about linting tools and prettier tool to format the codebase
     and maintain a uniform code standard across the project.
+    - [Linting JavaScript in Visual
+      Studio](https://learn.microsoft.com/en-us/visualstudio/javascript/linting-javascript?view=visualstudio)
+    - [lit-analyzer](https://www.npmjs.com/package/lit-analyzer)
 4.  Manage the project and the wiki using a monorepo.
 5.  Use copilot to document and test the codebase and generate
     documentation for the wiki.
-6.  use a skill for security audit and for code review to ensure the
+6.  Use a skill for security audit and for code review to ensure the
     codebase is secure and follows best practices.
 7.  Develop a taxonomy for reducing ambiguity and creating effective
     embeddings of project specific artifacts to better support RAG and
     steering. (c.f. lexical WikiData)
-
-------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 

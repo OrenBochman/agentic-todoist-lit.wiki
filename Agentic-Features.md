@@ -82,5 +82,6 @@
     codebase to identify find edge cases to test? Think orthogonal
     arrays
 
-[^3]: aren’t there methodologies for discovering and detecting
-    combinations of edge cases that create bugs?
+[^3]: [fuzzing](https://en.wikipedia.org/wiki/Fuzzing) is a technique
+    used to discover security vulnerabilities and bugs by providing
+    random or unexpected inputs to a program

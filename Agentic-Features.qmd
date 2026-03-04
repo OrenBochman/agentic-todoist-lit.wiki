@@ -40,4 +40,4 @@ there are some themes I want to highlight in agentic coding
 1. creation of dashboards
 1. using agent to create issues to track bugs and their resolution and regressions.
 1. create dashboards to track the project's progress and health.
-1. ensure we 20 of tests cover the happy path while 80% of tests cover edge cases and paths less traveled. ^[can we use a Bayesian optimization approach to explore/exploit the codebase to identify find edge cases to test? Think orthogonal arrays] ^[aren't there methodologies for discovering and detecting combinations of edge cases that create bugs?]
+1. ensure we 20 of tests cover the happy path while 80% of tests cover edge cases and paths less traveled. ^[can we use a Bayesian optimization approach to explore/exploit the codebase to identify find edge cases to test? Think orthogonal arrays] ^[[fuzzing](https://en.wikipedia.org/wiki/Fuzzing) is a technique used to discover security vulnerabilities and bugs by providing random or unexpected inputs to a program]
