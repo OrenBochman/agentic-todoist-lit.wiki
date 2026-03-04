@@ -4,6 +4,8 @@
 
 1.  [x] added a [dark mode](Feature-Dark-Mode.qmd) toggler as a web
     component.
+2.  [x] added [import/export todos](Feature-Import-Export.qmd) as a
+    reusable web component.
 
 ## Agentic Todoist Requested features:
 
@@ -28,6 +30,5 @@
       again removes the date filter
     - clicking on a project filters the todo list to show only todos in
       that project. clicking again removes the project filter.
-3.  add import and export todos to a json file.
-4.  add a kanban view to the app
-5.  add a calendar view to the app
+3.  add a kanban view to the app
+4.  add a calendar view to the app

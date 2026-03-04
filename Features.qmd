@@ -6,6 +6,7 @@ format: gfm
 ## Agentic Todoist Completed features:
 
 1. [x] added a [dark mode](Feature-Dark-Mode.qmd) toggler as a web component.
+2. [x] added [import/export todos](Feature-Import-Export.qmd) as a reusable web component.
 
 
 ## Agentic Todoist Requested features:
@@ -24,6 +25,5 @@ format: gfm
     - clicking on a tag filters the todo list to show only. kb-tag navigates to the kanban view without changing the filtering. clicking again removes the tag filter.
     - clicking on a date filters the todo list to show only todos from that date, clicking again switches to till the data, clicking again removes the date filter
     - clicking on a project filters the todo list to show only todos in that project. clicking again removes the project filter.
-1. add import and export todos to a json file.
 1. add a kanban view to the app
 1. add a calendar view to the app
