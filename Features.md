@@ -9,7 +9,18 @@
 
 ## Agentic Todoist Requested features:
 
-1.  add some todoist features to the app parsing:
+1.  add editing of task text.
+
+2.  add support for \#tags using a parser web component that emits
+    normalized tags to the planner.
+
+3.  add support for editing tags on existing tasks.
+
+4.  add support for filtering by tags by clicking on them in the UI. a
+    second click on the same tag removes the filter.
+
+5.  add some todoist features to the app parsing:
+
     - p1-p4 priority levels via
     - tags +tag indicates a tag +kb-tag indicates `tag` is a kanban
       column name
@@ -21,7 +32,9 @@
         using Red (Overdue) Green (today but not overdue) Brown
         (tomorrow) Purple (2-7 days) and None (8 days+)
     - deadlines - {tommorrow}
-2.  add filtering by clicking on tags, projects and dates in the app
+
+6.  add filtering by clicking on tags, projects and dates in the app
+
     - clicking on a tag filters the todo list to show only. kb-tag
       navigates to the kanban view without changing the filtering.
       clicking again removes the tag filter.
@@ -30,5 +43,7 @@
       again removes the date filter
     - clicking on a project filters the todo list to show only todos in
       that project. clicking again removes the project filter.
-3.  add a kanban view to the app
-4.  add a calendar view to the app
+
+7.  add a kanban view to the app
+
+8.  add a calendar view to the app

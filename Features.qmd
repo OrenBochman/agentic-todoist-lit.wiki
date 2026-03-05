@@ -11,6 +11,13 @@ format: gfm
 
 ## Agentic Todoist Requested features:
 
+1. add editing of task text.
+
+1. add support for #tags using a parser web component that emits normalized tags to the planner.
+1. add support for editing tags on existing tasks.
+1. add support for filtering by tags by clicking on them in the UI. a second click on the same tag removes the filter.
+
+
 1. add some todoist features to the app parsing:
     - p1-p4 priority levels via 
     - tags 
